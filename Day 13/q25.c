@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 13  Question: 25
-* Date : 03-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q25: Write a program to implement a basic calculator using switch-case for +, -, *, /, %.

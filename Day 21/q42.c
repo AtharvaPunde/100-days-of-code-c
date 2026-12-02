@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 21  Question: 42
-* Date : 06-09-2026 
 *
 * PROBLEM STATEMENT:
 *Q42: Write a program to check if a number is a perfect number.

@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 20  Question: 39
-* Date : 06-09-2026 
 *
 * PROBLEM STATEMENT:
 *Q41: Write a program to swap the first and last digit of a number.

@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 16  Question: 31
-* Date : 06-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q31: Write a program to take a number as input and print its equivalent binary representation.

@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 18  Question: 35
-* Date : 06-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q36: Write a program to find the HCF (GCD) of two numbers.

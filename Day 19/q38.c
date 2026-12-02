@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 19  Question: 37
-* Date : 06-09-2026 
 *
 * PROBLEM STATEMENT:
 *Q38: Write a program to find the sum of digits of a number.

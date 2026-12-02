@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 23  Question: 45
-* Date : 06-09-2026 
 *
 * PROBLEM STATEMENT:
 *Q45: Write a program to find the sum of the series: 2/3 + 4/7 + 6/11 + 8/15 + ... up to n terms.

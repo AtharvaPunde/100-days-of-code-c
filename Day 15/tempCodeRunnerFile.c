@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 15  Question: 29
-* Date : 05-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q30: Write a program to reverse a given number.

@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 14  Question: 28
-* Date : 04-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q28: Write a program to print the product of even numbers from 1 to n.

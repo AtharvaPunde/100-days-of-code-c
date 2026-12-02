@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 17  Question: 34
-* Date : 06-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q34: Write a program to check if a number is prime.

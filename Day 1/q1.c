@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 01  Question: 1 
-* Date : 22-08-2026 
 *
 * PROBLEM STATEMENT: 
 * Q1: Write a program to input two numbers and display their sum.

@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 18  Question: 35
-* Date : 06-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q35: Write a program to print all factors of a given number.

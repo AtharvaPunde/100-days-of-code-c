@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 13  Question: 26
-* Date : 03-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q26: Write a program to print numbers from 1 to n.

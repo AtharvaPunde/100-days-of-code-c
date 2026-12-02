@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 11  Question: 22
-* Date : 01-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q22: Write a program to find profit or loss percentage given cost price and selling price.

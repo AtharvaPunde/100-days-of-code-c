@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 11  Question: 21
-* Date : 01-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q21: Write a program to display the month name and number of days using switch-case for a given month number.

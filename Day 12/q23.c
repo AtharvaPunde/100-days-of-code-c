@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 12  Question: 23
-* Date : 02-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q23: Write a program to calculate library fine based on late days as follows: 

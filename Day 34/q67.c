@@ -1,0 +1,33 @@
+/* 
+* Name : Atharva Punde 
+* Roll : 560041860
+* Day  : 23  Question: 46
+*
+* PROBLEM STATEMENT:
+Q67: Insert an element in an array at a given position.
+*/
+
+#include <stdio.h>
+
+int main()
+{
+    int a[100], n, pos, x, i;
+
+    scanf("%d", &n);
+
+    for (i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+
+    scanf("%d %d", &pos, &x);
+
+    for (i = n; i >= pos; i--)
+        a[i] = a[i - 1];
+
+    a[pos - 1] = x;
+    n++;
+
+    for (i = 0; i < n; i++)
+        printf("%d ", a[i]);
+
+    return 0;
+}

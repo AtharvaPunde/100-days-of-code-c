@@ -2,7 +2,6 @@
 * Name : Atharva Punde 
 * Roll : 560041860
 * Day  : 12  Question: 24
-* Date : 02-09-2026 
 *
 * PROBLEM STATEMENT:
 * Q24: Write a program to calculate electricity bill based on units consumed with these rates: 
